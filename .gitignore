@@ -1,0 +1,17 @@
+# build outputs
+out/
+*.dex
+*.class
+hdmisend
+*.o
+
+# fetched dependencies (see build/BUILD.md)
+tinyalsa*/
+zig-*/
+r8.jar
+jdk-*/
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.swp

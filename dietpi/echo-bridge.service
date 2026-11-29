@@ -1,0 +1,12 @@
+[Unit]
+Description=Konsolen-Ton vom Beamer per WLAN auf die Echos (via Fire TV)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/echo-bridge.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
